@@ -1,4 +1,4 @@
-/* Kidrise 精選產品資料 — 由 stemtoy.com.hk 公開產品資料於 2026-11-18 匯出。價格以網店結帳頁為準。
+/* Kidrise 精選產品資料 — 由 stemtoy.com.hk 公開產品資料於 2026-12-28 匯出。價格以網店結帳頁為準。
    更新方法：修改此檔或重新匯出。h = stemtoy.com.hk 產品 handle */
 window.KR_PRODUCTS = [
  {
@@ -15,9 +15,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Amazing Telescope for Kids (60×)",
   "r": 4.6,
-  "rc": 210,
-  "ne": "Amazing Telescope for Kids (60×)"
+  "rc": 210
  },
  {
   "h": "kidrise-amazing-microscope",
@@ -33,9 +33,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Amazing Microscope for Kids",
   "r": 4.6,
-  "rc": 165,
-  "ne": "Amazing Microscope for Kids"
+  "rc": 165
  },
  {
   "h": "kidrise-science-1000x-digital-microscope",
@@ -51,9 +51,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "1000× Digital Microscope with LCD Screen",
   "r": 4.4,
-  "rc": 95,
-  "ne": "1000× Digital Microscope with LCD Screen"
+  "rc": 95
  },
  {
   "h": "kidrise-bundle-telescope-microscope",
@@ -69,9 +69,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Telescope + Microscope Explorer Bundle",
   "r": 4.4,
-  "rc": 288,
-  "ne": "Telescope + Microscope Explorer Bundle"
+  "rc": 288
  },
  {
   "h": "kidrise-microscope-adventure-web-app",
@@ -87,9 +87,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Microscope Adventure Web App",
   "r": 4.7,
-  "rc": 46,
-  "ne": "Microscope Adventure Web App"
+  "rc": 46
  },
  {
   "h": "kidrise-telescope-web-app",
@@ -105,9 +105,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Star Explorer Web App",
   "r": 4.7,
-  "rc": 19,
-  "ne": "Star Explorer Web App"
+  "rc": 19
  },
  {
   "h": "kidrise-wooden-model-toy-robot-hand",
@@ -123,9 +123,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Wooden Robot Hand Model",
   "r": 4.5,
-  "rc": 88,
-  "ne": "Wooden Robot Hand Model"
+  "rc": 88
  },
  {
   "h": "kidrise-wooden-model-toy-periscope",
@@ -141,9 +141,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Wooden Periscope Model",
   "r": 4.5,
-  "rc": 70,
-  "ne": "Wooden Periscope Model"
+  "rc": 70
  },
  {
   "h": "kidrise-wooden-model-toy-lift",
@@ -159,9 +159,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Wooden Lift Model",
   "r": 4.3,
-  "rc": 86,
-  "ne": "Wooden Lift Model"
+  "rc": 86
  },
  {
   "h": "kidrise-wooden-model-toy-hydraulic-excavator",
@@ -177,9 +177,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Wooden Hydraulic Excavator Model",
   "r": 4.3,
-  "rc": 94,
-  "ne": "Wooden Hydraulic Excavator Model"
+  "rc": 94
  },
  {
   "h": "kidrise-wooden-model-toy-butterfly",
@@ -195,9 +195,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Wooden Flapping Butterfly Model",
   "r": 4.6,
-  "rc": 76,
-  "ne": "Wooden Flapping Butterfly Model"
+  "rc": 76
  },
  {
   "h": "kidrise-mechanical-paper-models-maternal-dilemma",
@@ -213,9 +213,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Kidrise🧒🏻STEM香港教育玩具｜STEAM科學實驗玩具｜STEM幼兒教育玩具｜啟智早教玩具｜蒙特梭利教具",
+  "ne": "Moving Paper Model: Busy Mother Bird",
   "r": 4.6,
-  "rc": 98,
-  "ne": "Moving Paper Model: Busy Mother Bird"
+  "rc": 98
  },
  {
   "h": "ambo-funtamin-dinosaur-torch-projector",
@@ -231,9 +231,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "sensory",
   "vendor": "Ambo Funtamin",
+  "ne": "Dinosaur Torch Projector",
   "r": 4.5,
-  "rc": 59,
-  "ne": "Dinosaur Torch Projector"
+  "rc": 59
  },
  {
   "h": "kidrise-engineering-dont-bother-jerry-preschool-kids-toy",
@@ -248,9 +248,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "game",
   "vendor": "香港STEM教育玩具",
+  "ne": "Cheese Push Family Game",
   "r": 4.7,
-  "rc": 82,
-  "ne": "Cheese Push Family Game"
+  "rc": 82
  },
  {
   "h": "kidrise-mathematics-neoland-animal-board-game-for-kids",
@@ -266,9 +266,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "logic",
   "vendor": "NEOLAND",
+  "ne": "NEOLAND Colour Code Matching Game",
   "r": 4.7,
-  "rc": 86,
-  "ne": "NEOLAND Colour Code Matching Game"
+  "rc": 86
  },
  {
   "h": "kidrise-science-bresser-binoculars-for-kids",
@@ -284,9 +284,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "BRESSER",
+  "ne": "BRESSER Binoculars for Kids",
   "r": 4.5,
-  "rc": 138,
-  "ne": "BRESSER Binoculars for Kids"
+  "rc": 138
  },
  {
   "h": "kidrise-montessori-goryeo-maze-animal-farm",
@@ -302,9 +302,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "motor",
   "vendor": "Goryeo Baby",
+  "ne": "Animal Farm Magnetic Bead Maze",
   "r": 4.6,
-  "rc": 128,
-  "ne": "Animal Farm Magnetic Bead Maze"
+  "rc": 128
  },
  {
   "h": "kidrise-engineering-toi-find-it-out-with-a-small-flashlight",
@@ -320,9 +320,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "game",
   "vendor": "TOI",
+  "ne": "TOI Find It with a Torch",
   "r": 4.5,
-  "rc": 84,
-  "ne": "TOI Find It with a Torch"
+  "rc": 84
  },
  {
   "h": "kidrise-montessori-goryeo-harvest-carrots-game",
@@ -338,9 +338,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "motor",
   "vendor": "Goryeo Baby",
+  "ne": "Wooden Carrot Harvest Game",
   "r": 4.6,
-  "rc": 88,
-  "ne": "Wooden Carrot Harvest Game"
+  "rc": 88
  },
  {
   "h": "kidrise-montessori-early-childhood-education-cloth-book",
@@ -355,9 +355,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "sensory",
   "vendor": "Jollybaby",
+  "ne": "3D Baby Cloth Book",
   "r": 4.5,
-  "rc": 200,
-  "ne": "3D Baby Cloth Book"
+  "rc": 200
  },
  {
   "h": "montessori-goryeobaby-elephant-xylophone",
@@ -373,9 +373,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "sensory",
   "vendor": "Goryeo Baby",
+  "ne": "Elephant Wooden Xylophone (8 notes)",
   "r": 4.5,
-  "rc": 115,
-  "ne": "Elephant Wooden Xylophone (8 notes)"
+  "rc": 115
  },
  {
   "h": "kidrise-montessori-saalin-finger-mazes",
@@ -390,9 +390,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "motor",
   "vendor": "Saalin",
+  "ne": "Two-Hand Finger Mazes",
   "r": 4.7,
-  "rc": 99,
-  "ne": "Two-Hand Finger Mazes"
+  "rc": 99
  },
  {
   "h": "kidrise-montessori-goryeo-baby-jenga-block",
@@ -408,9 +408,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "game",
   "vendor": "Goryeo Baby",
+  "ne": "Wooden Stacking Tower Game",
   "r": 4.7,
-  "rc": 160,
-  "ne": "Wooden Stacking Tower Game"
+  "rc": 160
  },
  {
   "h": "kidrise-maths-pinwheel-make-it-6-puzzle",
@@ -426,9 +426,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "logic",
   "vendor": "Pinwheel",
+  "ne": "Pinwheel Magnetic Hexagon Maths Puzzle",
   "r": 4.7,
-  "rc": 121,
-  "ne": "Pinwheel Magnetic Hexagon Maths Puzzle"
+  "rc": 121
  },
  {
   "h": "kidrise-montessori-onshine-number-learning-locks",
@@ -444,9 +444,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "motor",
   "vendor": "Onshine",
+  "ne": "Number Locks Learning Toy",
   "r": 4.6,
-  "rc": 129,
-  "ne": "Number Locks Learning Toy"
+  "rc": 129
  },
  {
   "h": "kidrise-engineering-toi-franks-fish-shop-kid-set",
@@ -462,9 +462,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "game",
   "vendor": "TOI",
+  "ne": "TOI Magnetic Fishing Set",
   "r": 4.5,
-  "rc": 80,
-  "ne": "TOI Magnetic Fishing Set"
+  "rc": 80
  },
  {
   "h": "kidrise-kids-electric-screwdriver-screws-gears-puzzle-237pcs",
@@ -480,9 +480,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Puzzle Creative",
+  "ne": "Kids Screwdriver Building Kit (237 pcs)",
   "r": 4.6,
-  "rc": 95,
-  "ne": "Kids Screwdriver Building Kit (237 pcs)"
+  "rc": 95
  },
  {
   "h": "kidrise-mathematics-hape-e5522-pallina-original-toy",
@@ -498,9 +498,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "game",
   "vendor": "Hape",
+  "ne": "Hape Pallina Ball Drop Game",
   "r": 4.6,
-  "rc": 82,
-  "ne": "Hape Pallina Ball Drop Game"
+  "rc": 82
  },
  {
   "h": "kidrise-montessori-guidecraft-interlox-discs-96pcs-set",
@@ -516,9 +516,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Guidecraft",
+  "ne": "Guidecraft Interlox Discs (96 pcs)",
   "r": 4.6,
-  "rc": 134,
-  "ne": "Guidecraft Interlox Discs (96 pcs)"
+  "rc": 134
  },
  {
   "h": "kidrise-engineering-toy-kitchen-cooking-set",
@@ -534,9 +534,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "pretend",
   "vendor": "香港STEM教育玩具",
+  "ne": "Toddler Play Kitchen Cooking Set",
   "r": 4.6,
-  "rc": 101,
-  "ne": "Toddler Play Kitchen Cooking Set"
+  "rc": 101
  },
  {
   "h": "kidrise-mathematics-mathforlove-prime-climb",
@@ -552,9 +552,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "logic",
   "vendor": "Math for Love",
+  "ne": "Prime Climb Maths Board Game",
   "r": 4.6,
-  "rc": 109,
-  "ne": "Prime Climb Maths Board Game"
+  "rc": 109
  },
  {
   "h": "kidrise-technology-ge634-hydraulic-robot-glove-toy",
@@ -569,9 +569,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Pro'sKit寶工",
+  "ne": "ProsKit Hydraulic Robot Glove",
   "r": 4.6,
-  "rc": 90,
-  "ne": "ProsKit Hydraulic Robot Glove"
+  "rc": 90
  },
  {
   "h": "kidrise-technology-hanye-diy-stem-robot-car",
@@ -586,9 +586,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "HANYE",
+  "ne": "Screw-Together STEM Car Kit",
   "r": 4.7,
-  "rc": 108,
-  "ne": "Screw-Together STEM Car Kit"
+  "rc": 108
  },
  {
   "h": "kidrise-engineering-hape-e8355-urban-themed-labyrinth",
@@ -604,9 +604,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "motor",
   "vendor": "Hape",
+  "ne": "Hape Wooden Marble Labyrinth",
   "r": 4.5,
-  "rc": 107,
-  "ne": "Hape Wooden Marble Labyrinth"
+  "rc": 107
  },
  {
   "h": "kidrise-mathematics-giromag-magnetic-puzzle-toy-80",
@@ -622,9 +622,9 @@ window.KR_PRODUCTS = [
   ],
   "area": "build",
   "vendor": "Giromag",
+  "ne": "Giromag Magnetic Tiles (80 pcs)",
   "r": 4.6,
-  "rc": 80,
-  "ne": "Giromag Magnetic Tiles (80 pcs)"
+  "rc": 80
  },
  {
   "h": "ambo-funtamin-solar-system-projector-high-quality",
@@ -640,8 +640,8 @@ window.KR_PRODUCTS = [
   ],
   "area": "science",
   "vendor": "Ambo Funtamin",
+  "ne": "Solar System Star Projector",
   "r": 4.5,
-  "rc": 104,
-  "ne": "Solar System Star Projector"
+  "rc": 104
  }
 ];
