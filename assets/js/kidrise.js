@@ -172,12 +172,19 @@
   }
 
   /* ---------- Product cards ---------- */
+  // 適用年齡：以網店標示的最低年齡（min）及我們的年齡組共同計算
+  function ageText(p) {
+    var a = p.ages || [], lo = Math.max(p.min || 0, parseInt(a[0], 10) || 0), last = a[a.length - 1] || "";
+    if (last === "9+") return T(lo + " 歲起", "Ages " + lo + "+");
+    var hi = parseInt(last.split("-")[1], 10);
+    return lo === hi ? T(lo + " 歲", "Age " + lo) : T(lo + "–" + hi + " 歲", "Ages " + lo + "–" + hi);
+  }
   function productCard(p, campaign) {
     var badges = "";
     if (p.own) badges += '<span class="chip chip--ink">' + T("Kidrise 自家品牌", "Kidrise original") + "</span>";
     var name = EN && p.ne ? p.ne : p.n;
     if (p.area && AREAS[p.area]) badges += '<span class="chip chip--' + AREAS[p.area].color + '">' + AREAS[p.area].zh + "</span>";
-    var ages = (p.ages || []).map(function (a) { return "<span>" + (AGE_LABEL[a] || a) + "</span>"; }).join("");
+    var ages = "<span>" + ageText(p) + "</span>";
     var compare = p.c && p.c > p.p ? "<s>" + money(p.c) + "</s>" : "";
     return (
       '<a class="pcard" href="' + esc(KR.productUrl(p.h, campaign)) + '" target="_blank" rel="noopener" title="' + esc(EN && p.ne ? p.ne : p.full) + '">' +
@@ -234,8 +241,8 @@
     "1-2": {
       title: "1–2 歲：用五感認識世界",
       lede: "這個階段的孩子透過觸摸、聆聽、抓握去理解世界。玩具宜簡單、耐用、沒有細小零件。",
-      points: ["感官刺激：布書、手敲琴、不同材質", "大肌肉與小手肌：抓握、拔插、敲打", "因果關係：「我按一下，就會發生事情」"],
-      tip: "家長小貼士：每次只放 2–3 件玩具，孩子會玩得更專注。",
+      points: ["感官刺激：布書、套杯、不同材質", "大肌肉與小手肌：抓握、拔插、敲打", "因果關係：「我按一下，就會發生事情」"],
+      tip: "留意：以下精選玩具由 2 歲起適用。1 歲可先玩套杯、大積木和家中物品，每次放 2–3 件已經足夠。",
     },
     "3-5": {
       title: "3–5 歲：小手更靈活，開始講規則",
@@ -261,8 +268,8 @@
     "1-2": {
       title: "Ages 1–2: discovering the world through the senses",
       lede: "Toddlers learn by touching, listening and grasping. Choose simple, sturdy toys with no small parts.",
-      points: ["Sensory play: cloth books, xylophones, different textures", "Gross and fine motor: grasping, posting, banging", "Cause and effect: \u201cI press it, something happens\u201d"],
-      tip: "Parent tip: put out only 2–3 toys at a time and your child will play with more focus.",
+      points: ["Sensory play: cloth books, stacking cups, different textures", "Gross and fine motor: grasping, posting, banging", "Cause and effect: \u201cI press it, something happens\u201d"],
+      tip: "Please note: the toys below are for age 2 and up. For age 1, start with stacking cups, large blocks and household things, 2–3 at a time.",
     },
     "3-5": {
       title: "Ages 3–5: nimbler hands, first rules",
