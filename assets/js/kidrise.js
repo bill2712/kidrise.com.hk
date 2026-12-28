@@ -596,6 +596,20 @@
   }
   KR.activityCount = ACTIVITIES.length;
 
+  /* ---------- 今日玩乜好：按日期輪替 ---------- */
+  var todaySlots = $$("[data-today]");
+  if (todaySlots.length) {
+    var now = new Date(), dayNo = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2026, 0, 1)) / 864e5);
+    todaySlots.forEach(function (el, i) {
+      var items = $$(".todayslot__i", el), n = (((dayNo + i * 3) % items.length) + items.length) % items.length;
+      items.forEach(function (x, k) { x.hidden = k !== n; });
+    });
+    var row = $('[data-today-row="' + ((now.getDay() + 6) % 7) + '"]');
+    if (row) row.classList.add("is-today");
+    var dateEl = $("[data-today-date]");
+    if (dateEl) dateEl.textContent = now.toLocaleDateString(EN ? "en-GB" : "zh-HK", { weekday: "long", month: "long", day: "numeric" });
+  }
+
   /* ---------- Print current page (activity cards & printables) ---------- */
   $$("[data-print-page]").forEach(function (b) {
     b.addEventListener("click", function () {
